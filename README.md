@@ -20,7 +20,7 @@
 | 프로젝트 | 무엇 | 역할 | 바로 보기 |
 |---|---|---|---|
 | 🚦 [FlowLight](https://github.com/jihooni217/FlowLight-AI-Traffic-Signal) | LLM Agent 3개가 교차로 신호를 짜는 데모 | 개인 프로젝트 | [Live Demo](https://jihooni217.github.io/FlowLight-AI-Traffic-Signal/) |
-| 🎁 [KeepCon](https://github.com/Jiwonang/KeepCon) | 기프티콘을 모아 가족·친구와 나눠 쓰는 앱 | 팀원 | [저장소](https://github.com/Jiwonang/KeepCon) |
+| 🎁 [KeepCon](https://github.com/jihooni217/KeepCon) | 기프티콘을 모아 가족·친구와 나눠 쓰는 앱 | 팀원 | [저장소](https://github.com/jihooni217/KeepCon) |
 | 🛡️ [알바가드](https://github.com/jihooni217/albaguard) | 못 받은 알바비를 기록으로 찾는 모바일 웹앱 | 개인 프로젝트 | [앱 열기](https://jihooni217.github.io/albaguard/) |
 | 🚗 [Raspbot 자율주행](https://github.com/jihooni217/raspbot-pbl-3team) | 카메라 한 대로 트랙을 도는 작은 자율주행차 | PBL 3조 조장 | [코드·영상](https://github.com/jihooni217/raspbot-pbl-3team) |
 
@@ -56,7 +56,7 @@ Agent 세 개가 차례로 교통 상황을 분석하고, 신호 시간을 계�
 
 Flutter(Dart), Riverpod, Firebase(Auth, Firestore)를 썼습니다.
 
-<a href="https://github.com/Jiwonang/KeepCon"><img src="https://img.shields.io/badge/Repository-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
+<a href="https://github.com/jihooni217/KeepCon"><img src="https://img.shields.io/badge/Repository-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
 
 <br><br>
 
