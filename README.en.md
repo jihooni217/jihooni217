@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:f97316&height=220&section=header&text=Jihoon%20Lee&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%20%C2%B7%20Backend%20Developer&descSize=22&descAlignY=60&animation=fadeIn" width="100%" alt="Jihoon Lee" />
 
 <p align="center">
-  I study AI and backend development in the Software department at Daegu University.<br>
+  I study AI and backend development in the Computer Software major at Daegu University.<br>
   I mostly build servers with an LLM inside, and demos anyone can open right away.
 </p>
 
@@ -20,9 +20,9 @@
 | Project | What | Role | Try it |
 |---|---|---|---|
 | 🚦 [FlowLight](https://github.com/jihooni217/FlowLight-AI-Traffic-Signal) | Three LLM Agents plan intersection signals | Personal project | [Live Demo](https://jihooni217.github.io/FlowLight-AI-Traffic-Signal/) |
-| 🎁 [KeepCon](https://github.com/Jiwonang/KeepCon) | Collect gift vouchers and share them with family and friends | Team member | [Repository](https://github.com/Jiwonang/KeepCon) |
-| 🛡️ [AlbaGuard](https://github.com/jihooni217/albaguard) | Mobile web app for finding unpaid part-time wages from your own records | Personal project | [Open app](https://jihooni217.github.io/albaguard/) |
-| 🚗 [Raspbot](https://github.com/jihooni217/raspbot-pbl-3team) | Small self-driving car that laps a track with one camera | Team 3 leader (PBL) | [Code · video](https://github.com/jihooni217/raspbot-pbl-3team) |
+| 🎁 [KeepCon](https://github.com/jihooni217/KeepCon) | Collect gift vouchers and share them with family and friends | Team member (Scan · Main pages) | [Repository](https://github.com/jihooni217/KeepCon) |
+| 🛡️ [AlbaGuard](https://github.com/jihooni217/albaguard) | Mobile web app for finding unpaid part-time wages from your own records | Class project (sole developer) | [Open app](https://jihooni217.github.io/albaguard/) |
+| 🚗 [Raspbot](https://github.com/jihooni217/raspbot-pbl-3team) | Small self-driving car that laps a track with one camera | PBL Team 3 leader · main developer | [Code · video](https://github.com/jihooni217/raspbot-pbl-3team) |
 
 <br>
 
@@ -32,7 +32,7 @@ A Multi-Agent demo that plans intersection signals with Upstage Solar Pro 4. It 
 
 <a href="https://jihooni217.github.io/FlowLight-AI-Traffic-Signal/"><img src="https://raw.githubusercontent.com/jihooni217/FlowLight-AI-Traffic-Signal/main/docs/flowlight_live_demo.gif" width="640" alt="FlowLight demo: the Agents show the signal plan step by step" /></a>
 
-Three Agents take turns: one reads the traffic, one plans the signal times, and one reviews the plan. Their output is held to a JSON Schema, and only plans that pass a rule-based Guardrail (minimum green time, cycle total) go into the simulator. FastAPI and SSE stream each step to the screen as it happens.
+Three Agents take turns: one reads the traffic, one plans the signal times, and one reviews the plan. Their output is held to a JSON Schema, and plans are checked by a rule-based Guardrail (minimum green time, cycle total), corrected if needed, and only then go into the simulator. FastAPI and SSE stream each step to the screen as it happens.
 
 I did the prompts and Schema, the server and Guardrail, the simulator hookup, the comparison runs, and the presentation.
 
@@ -50,13 +50,13 @@ I did the prompts and Schema, the server and Guardrail, the simulator hookup, th
 
 ## 🎁 KeepCon <sub>team project</sub>
 
-A Flutter app that pulls gift vouchers scattered across different apps into one place, so family or friends can share them as a group. The original repository is [Jiwonang/KeepCon](https://github.com/Jiwonang/KeepCon), and I joined as a team member.
+A Flutter app that pulls gift vouchers scattered across different apps into one place, so family or friends can share them as a group. The original repository is [Jiwonang/KeepCon](https://github.com/Jiwonang/KeepCon), and I owned the Scan/Add page, then also took over the Main page after its owner left the team.
 
-We split four pages (Home, Scan/Add, Share, Login/Settings) by owner and built them at the same time. Models used by more than one page lived only in `lib/shared`, and CI blocked duplicate definitions. Nothing went into `main` or `develop` without a PR that passed CI.
+We split four pages (Main/Home, Scan/Add, Share, Login/Settings) by owner and built them at the same time. Models used by more than one page lived only in `lib/shared`, and CI blocked duplicate definitions. Nothing went into `main` or `develop` without a PR that passed CI.
 
 Built with Flutter (Dart), Riverpod, and Firebase (Auth, Firestore).
 
-<a href="https://github.com/Jiwonang/KeepCon"><img src="https://img.shields.io/badge/Repository-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
+<a href="https://github.com/jihooni217/KeepCon"><img src="https://img.shields.io/badge/Repository-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
 
 <br><br>
 
@@ -81,16 +81,16 @@ A mobile web app that helps college students on hourly part-time jobs log their 
 
 ## 🚗 Raspbot Self-Driving Car
 
-A small self-driving car that laps a track on its own with a single camera. It runs on a Raspberry Pi 5, and I led Team 3 in the Daegu University PBL course.
+A small self-driving car that laps a track on its own with a single camera. It runs on a Raspberry Pi 5, and I was Team 3 leader and main developer in the Daegu University PBL course.
 
 <a href="https://github.com/jihooni217/raspbot-pbl-3team"><img src="https://raw.githubusercontent.com/jihooni217/raspbot-pbl-3team/main/docs/media/outer_lap_4x.gif" width="640" alt="Raspbot lapping the outer loop of the track (4x speed)" /></a>
 
 It follows the lane with OpenCV and changes speed by floor color. YOLO makes it stop for a person or a STOP sign, and it pulls up on its own when it gets back to the START line.
 
-Codex wrote the code. My side was writing a spec for each feature: goal, rule table, numeric success criteria, and safety rules. Before the wheels turned, every change was tested on photos and a fake device. When a run went wrong, I put the run log next to the camera video to find the cause. The outer-loop logs alone pass 60 runs. For the demo, I merged these features into one program.
+Codex wrote the code. My side was writing a spec for each feature except the control panel: goal, rule table, numeric success criteria, and safety rules. Before the wheels turned, every change was tested on photos and a fake device. When a run went wrong, I put the run log next to the camera video to find the cause. The outer-loop logs alone pass 60 runs. For the demo, I merged these features into one program.
 
-- On demo day, all 7 runs on the real track's outer loop finished (37–44 s).
-- In the photo test, corner decisions went from 28% to 81%.
+- On demo day, all 7 runs on the real track's outer loop finished (37–44 s; 2 person-stop test runs counted separately).
+- I built a photo test to compare versions and switched to the better one, so corner decisions went from 28% to 81%.
 - For text commands, the AI may pick only one of 11 fixed actions and turns down anything else.
 
 <a href="https://github.com/jihooni217/raspbot-pbl-3team"><img src="https://img.shields.io/badge/Repository-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
@@ -106,7 +106,7 @@ Codex wrote the code. My side was writing a spec for each feature: goal, rule ta
 
 ## 🔧 Recent
 
-- 2026-11 · Raspbot self-driving demo at the Daegu University PBL (Team 3 leader)
+- 2026-11 · Raspbot self-driving demo at the Daegu University PBL (Team 3 leader · main developer)
 - 2026-10 · FlowLight was featured on the [Upstage Education blog](https://edu.upstage.ai/blog/daegu-bootcamp-flowlight)
 
 <br>
