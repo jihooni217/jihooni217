@@ -20,7 +20,7 @@
 | 프로젝트 | 무엇 | 역할 | 바로 보기 |
 |---|---|---|---|
 | 🚦 [FlowLight](https://github.com/jihooni217/FlowLight-AI-Traffic-Signal) | LLM Agent 3개가 교차로 신호를 짜는 데모 | 개인 프로젝트 | [Live Demo](https://jihooni217.github.io/FlowLight-AI-Traffic-Signal/) |
-| 🎁 [KeepCon](https://github.com/jihooni217/KeepCon) | 기프티콘을 모아 가족·친구와 나눠 쓰는 앱 | 팀원 | [저장소](https://github.com/jihooni217/KeepCon) |
+| 🎁 [KeepCon](https://github.com/jihooni217/KeepCon) | 기프티콘을 모아 가족·친구와 나눠 쓰는 앱 | 팀원 (스캔 · 메인 페이지) | [저장소](https://github.com/jihooni217/KeepCon) |
 | 🛡️ [알바가드](https://github.com/jihooni217/albaguard) | 못 받은 알바비를 기록으로 찾는 모바일 웹앱 | 수업 프로젝트 (개발 혼자) | [앱 열기](https://jihooni217.github.io/albaguard/) |
 | 🚗 [Raspbot 자율주행](https://github.com/jihooni217/raspbot-pbl-3team) | 카메라 한 대로 트랙을 도는 작은 자율주행차 | PBL 3조 조장 · 개발 전담 | [코드·영상](https://github.com/jihooni217/raspbot-pbl-3team) |
 
@@ -50,7 +50,7 @@ Agent 세 개가 차례로 교통 상황을 분석하고, 신호 시간을 계�
 
 ## 🎁 KeepCon <sub>팀 프로젝트</sub>
 
-여러 앱에 흩어진 기프티콘을 한곳에 모으고, 가족이나 친구와 그룹으로 나눠 쓰는 Flutter 앱입니다. 원본 저장소는 [Jiwonang/KeepCon](https://github.com/Jiwonang/KeepCon)이고, 저는 팀원으로 참여했습니다.
+여러 앱에 흩어진 기프티콘을 한곳에 모으고, 가족이나 친구와 그룹으로 나눠 쓰는 Flutter 앱입니다. 원본 저장소는 [Jiwonang/KeepCon](https://github.com/Jiwonang/KeepCon)이고, 저는 스캔 · 추가 페이지를 맡았다가 메인 페이지 담당 팀원이 빠진 뒤 메인 페이지도 맡았습니다.
 
 홈, 스캔·추가, 공유, 로그인/설정 네 페이지를 담당자별로 나눠 동시에 만들었습니다. 여러 페이지가 같이 쓰는 모델은 `lib/shared` 한곳에만 두고 CI가 중복 정의를 막았습니다. `main`과 `develop`에는 PR을 열고 CI를 통과해야만 합칠 수 있었습니다.
 
@@ -69,7 +69,7 @@ Flutter(Dart), Riverpod, Firebase(Auth, Firestore)를 썼습니다.
 - 기록과 실제 입금액을 비교해 차액을 찾고, 사장에게 보낼 정산 요청 문구까지 만들어 줍니다.
 - 기록을 고치거나 지우면 언제, 왜 바꿨는지가 남습니다.
 - 기록마다 SHA-256으로 확인 번호를 만들어 Supabase에 등록 시각과 함께 남깁니다. 누구나 확인 페이지에서 그 시각을 조회할 수 있습니다.
-- 서버로 가는 건 확인 번호, 기록 번호, 무작위 기기 번호뿐입니다. 근무지와 시각, 금액은 폰에만 남습니다.
+- 서버로 가는 건 확인 번호, 기록 번호, 무작위 기기 번호뿐입니다. 근무지 이름, 출퇴근 시각, 금액은 폰에만 남습니다.
 - 근무 기록, 수정 이력, 계산 근거를 PDF 한 묶음으로 뽑을 수 있습니다.
 - React와 Vite로 만들었고, GitHub Actions로 GitHub Pages에 배포합니다.
 
@@ -87,10 +87,10 @@ Flutter(Dart), Riverpod, Firebase(Auth, Firestore)를 썼습니다.
 
 OpenCV로 차선을 따라가면서 바닥 색에 따라 속도를 바꾸고, YOLO로 사람이나 STOP 표지를 보면 멈춥니다. START 선에 돌아오면 스스로 섭니다.
 
-코드는 Codex가 썼고, 저는 기능마다 지시서(목표, 규칙표, 숫자로 된 성공 기준, 안전 규칙)를 쓰는 쪽이었습니다. 바퀴를 돌리기 전에는 사진과 가짜 장치로 먼저 시험했고, 잘못 달리면 주행 기록과 카메라 영상을 나란히 놓고 원인을 찾았습니다. 큰길 주행 기록만 60판이 넘습니다. 발표 시연 코드는 이 기능들을 한 프로그램으로 합쳐 완성했습니다.
+코드는 Codex가 썼고, 저는 조종판을 뺀 기능마다 지시서(목표, 규칙표, 숫자로 된 성공 기준, 안전 규칙)를 쓰는 쪽이었습니다. 바퀴를 돌리기 전에는 사진과 가짜 장치로 먼저 시험했고, 잘못 달리면 주행 기록과 카메라 영상을 나란히 놓고 원인을 찾았습니다. 큰길 주행 기록만 60판이 넘습니다. 발표 시연 코드는 이 기능들을 한 프로그램으로 합쳐 완성했습니다.
 
 - 발표 날 실제 트랙 큰길 7판을 모두 완주했습니다 (37~44초).
-- 사진 시험에서 모서리 판단이 28%에서 81%로 올랐습니다.
+- 사진 시험 도구를 만들어 여러 판을 비교하고 더 나은 판으로 바꿔, 모서리 판단이 28%에서 81%로 올랐습니다.
 - 글로 명령하면 AI가 정해진 동작 11개 중 하나만 고르고, 그 밖의 요청은 거절합니다.
 
 <a href="https://github.com/jihooni217/raspbot-pbl-3team"><img src="https://img.shields.io/badge/Repository-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
