@@ -21,7 +21,7 @@
 |---|---|---|---|
 | 🚦 [FlowLight](https://github.com/jihooni217/FlowLight-AI-Traffic-Signal) | LLM Agent 3개가 교차로 신호를 짜는 데모 | 개인 프로젝트 | [Live Demo](https://jihooni217.github.io/FlowLight-AI-Traffic-Signal/) |
 | 🎁 [KeepCon](https://github.com/jihooni217/KeepCon) | 기프티콘을 모아 가족·친구와 나눠 쓰는 앱 | 팀원 | [저장소](https://github.com/jihooni217/KeepCon) |
-| 🛡️ [알바가드](https://github.com/jihooni217/albaguard) | 못 받은 알바비를 기록으로 찾는 모바일 웹앱 | 개인 프로젝트 | [앱 열기](https://jihooni217.github.io/albaguard/) |
+| 🛡️ [알바가드](https://github.com/jihooni217/albaguard) | 못 받은 알바비를 기록으로 찾는 모바일 웹앱 | 수업 프로젝트 (개발 혼자) | [앱 열기](https://jihooni217.github.io/albaguard/) |
 | 🚗 [Raspbot 자율주행](https://github.com/jihooni217/raspbot-pbl-3team) | 카메라 한 대로 트랙을 도는 작은 자율주행차 | PBL 3조 조장 | [코드·영상](https://github.com/jihooni217/raspbot-pbl-3team) |
 
 <br>
