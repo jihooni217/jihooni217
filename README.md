@@ -32,7 +32,7 @@ Upstage Solar Pro 4로 교차로 신호를 짜는 Multi-Agent 데모입니다. �
 
 <a href="https://jihooni217.github.io/FlowLight-AI-Traffic-Signal/"><img src="https://raw.githubusercontent.com/jihooni217/FlowLight-AI-Traffic-Signal/main/docs/flowlight_live_demo.gif" width="640" alt="FlowLight 데모 화면: Agent가 신호 계획을 단계별로 보여 줌" /></a>
 
-Agent 세 개가 차례로 교통 상황을 분석하고, 신호 시간을 계획하고, 그 계획을 다시 평가합니다. 출력은 JSON Schema로 형식을 묶어 두고, 규칙 기반 Guardrail(최소 녹색 시간, 주기 합계)을 통과한 계획만 시뮬레이터에 넣습니다. 판단 과정은 FastAPI와 SSE로 한 단계씩 화면에 보여 줍니다.
+Agent 세 개가 차례로 교통 상황을 분석하고, 신호 시간을 계획하고, 그 계획을 다시 평가합니다. 출력은 JSON Schema로 형식을 묶어 두고, 규칙 기반 Guardrail(최소 녹색 시간, 주기 합계)로 검사하고 필요하면 고친 계획만 시뮬레이터에 넣습니다. 판단 과정은 FastAPI와 SSE로 한 단계씩 화면에 보여 줍니다.
 
 프롬프트와 Schema 설계, 서버와 Guardrail, 시뮬레이터 연결, 비교 실험, 발표까지 직접 했습니다.
 
